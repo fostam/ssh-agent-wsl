@@ -1,6 +1,6 @@
 # WSL to Pageant SSH agent bridge
 
-`.ssh-agent.sh` lets SSH clients inside WSL use the keys held by
+`ssh-agent-wsl.sh` lets SSH clients inside WSL use the keys held by
 [Pageant](https://www.chiark.greenend.org.uk/~sgtatham/putty/) running on
 Windows, so you don't need a separate agent (or a copy of your keys) in WSL.
 
@@ -79,7 +79,7 @@ export PAGEANT_CONF="/mnt/c/Users/<you>/.ssh/pageant.conf"
 Add to your `.bashrc`:
 
 ```bash
-source ~/.ssh-agent.sh   # defines ssh_agent_bridge()
+source ~/ssh-agent-wsl.sh   # defines ssh_agent_bridge()
 ssh_agent_bridge         # establish the bridge at startup (silent, idempotent)
 ```
 

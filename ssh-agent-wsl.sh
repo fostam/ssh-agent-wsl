@@ -1,8 +1,8 @@
 # Bridges the WSL SSH agent socket to Windows Pageant via npiperelay + socat.
 #
 # Usage (in .bashrc):
-#   source ~/.ssh-agent.sh   # defines ssh_agent_bridge()
-#   ssh_agent_bridge         # establish bridge at startup (silent, idempotent)
+#   source ~/ssh-agent-wsl.sh   # defines ssh_agent_bridge()
+#   ssh_agent_bridge            # establish bridge at startup (silent, idempotent)
 #
 # Force a teardown and rebuild interactively:
 #   ssh_agent_bridge --force
